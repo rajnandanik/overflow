@@ -2,8 +2,6 @@
 
 Kickstart your Next.js development with this ready-to-use starter project integrated with [Appwrite](https://www.appwrite.io)
 
-## 🚀 LIVE LINK (https://overflow-sa9t-git-main-bikram-singhs-projects-45376413.vercel.app/)
-
 ## 🚀Getting started
 
 ###
