@@ -9,7 +9,7 @@ Kickstart your Next.js development with this ready-to-use starter project integr
 Clone the Project
 Clone this repository to your local machine using Git:
 
-`git clone[ https://github.com/appwrite/starter-for-nextjs](https://github.com/BikramSingh2004/overflow/`
+`git clone[ https://github.com/appwrite/starter-for-nextjs](https://github.com/rajnandanik/overflow`
 
 ## 🛠️ Development guid
 
